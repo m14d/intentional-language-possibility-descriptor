@@ -1,0 +1,27 @@
+# Local agent instructions, at any directory level
+AGENTS.md
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*~
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+.codex/
+.agents/
+
+# Temporary output
+__pycache__/
+*.pyc
+.venv/
+build/
+cmake-build-*/
+*.zip
