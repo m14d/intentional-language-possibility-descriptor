@@ -34,6 +34,8 @@ The ICE/ICL names, syntaxes and experimental profiles are open for discussion. E
 
 Maintain matching files and identifiers in `fr/` and `en/`. Translate requirements, examples, caveats and questions, not just summaries. If versions differ, raise the issue and review both.
 
+Diagrams in the [visual guide](VISUAL-GUIDE.md) are Mermaid sources editable in Markdown. Preserve the same nodes, branches and exchanges in both languages, translate labels and provide a textual explanation. State the status of the illustrated mechanisms and the relevant RFCs. Check Mermaid syntax and rendering when editing a diagram: the Python documentation check does not verify that rendering.
+
 The initial project author may be identified separately from an RFC's authors and contributors. Credit only identified contributions, and do not equate attribution with approval or exclusive ownership.
 
 ## Preparing the repository

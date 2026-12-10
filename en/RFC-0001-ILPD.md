@@ -37,6 +37,26 @@ Traditional interfaces are mainly designed by publishers. ILPD assigns the site 
 6. The agent cannot extend permissions or invent site capabilities.
 7. Data, business actions and validation do not depend on generated layout.
 
+### 2.1. One site, an experience shaped by each user
+
+> One site, interfaces shaped by each user's intent.
+
+ILPD aims to make a site a space of possibilities that each user can explore and organize around their needs, preferences and usage context. Personalization applies to representations, interactions and user journeys, beyond colors or layout. Users express what they want to accomplish; the agent helps build a suitable interface within the site's boundaries.
+
+With equivalent resources and permissions, two people can therefore use different compositions of the same site. One person can also change their view during a visit: their current needs cannot be reduced to a permanent profile. The site preserves its semantic and business consistency while supporting multiple ways to understand its data and use its possibilities.
+
+On a real estate site, the same properties could, for example, support the following representations:
+
+| Expressed intent | Possible composition |
+|---|---|
+| “I want to see where the properties are and view their photos.” | A map linked to images and information about each property |
+| “I want to compare prices and floor areas.” | A comparison chart and textual values with their units |
+| “I want to refine my criteria using the keyboard.” | A form with accessible labels, a consistent navigation order and textual results |
+
+These examples assume that the necessary data and capabilities are available and authorized. Adapting a view does not by itself change source data, its meaning, or the applicable constraints and permissions. A business change remains a declared, controlled action under [RFC-0008](RFC-0008-RUNTIME.md) and [RFC-0012](RFC-0012-MCP.md). Required information and confirmations remain accessible regardless of composition.
+
+This ambition builds on the separation between SOM and presentation; it prescribes no profiling or preference persistence mechanism. Its evaluation follows criteria P2, P4 and P5: produce relevant views for different intents from the same SOM, then adapt the composition without losing useful compatible state. See also flows D3 and D4 in the [visual guide](VISUAL-GUIDE.md).
+
 ## 3. Conventions and requirement status
 
 Accepted principles and candidate mechanisms are distinguished in [DECISIONS.md](DECISIONS.md). Requirements in proposed sections remain candidates. Example syntax is not a normative grammar.

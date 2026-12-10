@@ -28,6 +28,7 @@ This collection proposes an intentional language and browser model: the site des
 These RFCs are open design proposals. They distinguish accepted principles from experimental mechanisms; examples and conformance scenarios are not an implementation. These documents are not official IETF RFCs or W3C standards.
 
 - [Accepted principles](DECISIONS.md)
+- [Visual guide: architecture and flows](VISUAL-GUIDE.md)
 - [Open questions](OPEN-QUESTIONS.md)
 - [Roadmap](ROADMAP.md)
 - [Contribution guide](CONTRIBUTING.md)

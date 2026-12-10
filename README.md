@@ -15,6 +15,8 @@ Business capabilities are exposed through **Model Context Protocol (MCP) servers
 
 Both directories contain the complete RFC collection, design principles, roadmap and open questions. Matching filenames identify equivalent documents in both languages.
 
+Explore the architecture and workflows in the visual guide: [English](en/VISUAL-GUIDE.md) / [Français](fr/VISUAL-GUIDE.md). Seven diagrams explain responsibilities, navigation, recomposition, local interactions, MCP actions, site isolation and contributions, with textual explanations and links to the relevant RFCs.
+
 ## Status
 
 This repository contains **Requests for Comments**, intended for technical review and collaborative design. It does not contain an operational browser or claim standards-body approval. Accepted project principles and unresolved proposals are identified separately; illustrative syntax is not a finalized grammar.

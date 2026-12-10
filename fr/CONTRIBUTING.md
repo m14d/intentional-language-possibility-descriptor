@@ -34,6 +34,8 @@ Les noms ICE/ICL, les syntaxes et profils expérimentaux peuvent être discutés
 
 Maintenir les mêmes fichiers et identifiants dans `fr/` et `en/`. Traduire les exigences, exemples, réserves et questions, pas seulement les résumés. En cas de divergence, ouvrir une question et faire relire les deux versions.
 
+Les diagrammes du [guide visuel](VISUAL-GUIDE.md) sont des sources Mermaid modifiables dans Markdown. Conserver les mêmes nœuds, branches et échanges dans les deux langues, traduire les libellés et fournir une explication textuelle. Préciser le statut des mécanismes représentés et les RFC concernées. Vérifier la syntaxe Mermaid et le rendu lors d'une modification : le contrôle documentaire Python ne vérifie pas ce rendu.
+
 L'auteur initial du projet peut être identifié séparément des auteurs et contributeurs d'une RFC. Ne créditer que des contributions effectivement identifiées et ne pas assimiler attribution, approbation et propriété exclusive.
 
 ## Préparation du dépôt

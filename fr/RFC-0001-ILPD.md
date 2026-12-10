@@ -40,6 +40,26 @@ Principes fondateurs :
 6. L'agent ne peut pas étendre les permissions ou inventer des capacités du site.
 7. Les données, les actions métier et la validation ne dépendent pas de la mise en page générée.
 
+### 2.1. Un même site, une expérience façonnée par chacun
+
+> Un même site, des interfaces façonnées par les intentions de chacun.
+
+ILPD vise à faire du site un espace de possibilités que chaque utilisateur peut explorer et organiser selon ses besoins, ses préférences et son contexte d'usage. La personnalisation porte sur les représentations, les interactions et les parcours, au-delà des couleurs ou de la disposition. L'utilisateur exprime ce qu'il souhaite accomplir ; l'agent l'aide à construire une interface adaptée, dans les limites du site.
+
+À ressources et permissions équivalentes, deux personnes peuvent ainsi utiliser des compositions différentes d'un même site. Une même personne peut aussi faire évoluer sa vue au cours de sa visite : ses besoins du moment ne se réduisent pas à un profil permanent. Le site conserve sa cohérence sémantique et métier tout en permettant plusieurs manières de comprendre ses données et d'utiliser ses possibilités.
+
+Sur un site immobilier, les mêmes biens pourraient par exemple alimenter les représentations suivantes :
+
+| Intention exprimée | Composition possible |
+|---|---|
+| « Je veux voir où se trouvent les biens et leurs photos. » | Carte liée à des images et aux informations de chaque bien |
+| « Je veux comparer les prix et les surfaces. » | Graphique comparatif et valeurs textuelles avec leurs unités |
+| « Je veux affiner mes critères au clavier. » | Formulaire avec libellés accessibles, ordre de navigation cohérent et résultats textuels |
+
+Ces exemples supposent que les données et capacités nécessaires sont disponibles et autorisées. Adapter la vue ne modifie à elle seule ni les données sources, ni leur signification, ni les contraintes et permissions applicables. Une modification métier reste une action déclarée et contrôlée selon [RFC-0008](RFC-0008-RUNTIME.md) et [RFC-0012](RFC-0012-MCP.md). Les informations et confirmations obligatoires restent accessibles, quelle que soit la composition.
+
+Cette ambition prolonge la séparation entre SOM et présentation ; elle ne fixe aucun mécanisme de profilage ou de persistance des préférences. Son évaluation rejoint les critères P2, P4 et P5 : produire des vues pertinentes pour des intentions différentes à partir d'un même SOM, puis adapter la composition sans perdre les états utiles compatibles. Voir aussi les parcours D3 et D4 du [guide visuel](VISUAL-GUIDE.md).
+
 ## 3. Conventions et statut des exigences
 
 Les principes retenus et les mécanismes candidats sont distingués dans [DECISIONS.md](DECISIONS.md). Les exigences formulées dans une section proposée restent candidates. La syntaxe des exemples n'est pas une grammaire normative.

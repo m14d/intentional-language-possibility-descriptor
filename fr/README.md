@@ -28,6 +28,7 @@ Ce corpus définit une proposition de langage et de navigateur intentionnels : l
 Les RFC sont des propositions ouvertes à discussion. Elles distinguent principes retenus et mécanismes expérimentaux ; ni les exemples ni les scénarios de conformité ne constituent une implémentation. Ces textes ne sont pas des RFC officielles IETF ni des standards W3C.
 
 - [Principes retenus](DECISIONS.md)
+- [Guide visuel : architecture et parcours](VISUAL-GUIDE.md)
 - [Questions ouvertes](OPEN-QUESTIONS.md)
 - [Feuille de route](ROADMAP.md)
 - [Guide de contribution](CONTRIBUTING.md)
